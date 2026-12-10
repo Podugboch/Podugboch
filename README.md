@@ -1,6 +1,6 @@
-<!-- Animated Wave Header -->
+<!-- Animated Wave Header (desc uses %26amp; because capsule-render emits a raw & otherwise, which makes the SVG invalid XML and browsers show only the alt text) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0077b6&height=220&section=header&text=Patrick%20Sean%20Odugboche&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI-Native%20Full-Stack%20%26%20Systems%20Engineer&descSize=18&descAlignY=55&descColor=60a5fa" width="100%" alt="Patrick Sean Odugboche" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0077b6&height=220&section=header&text=Patrick%20Sean%20Odugboche&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI-Native%20Full-Stack%20%26amp%3B%20Systems%20Engineer&descSize=18&descAlignY=55&descColor=60a5fa" width="100%" alt="Patrick Sean Odugboche" />
 </div>
 
 <!-- Typing SVG -->
