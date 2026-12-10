@@ -5,7 +5,7 @@
 
 <!-- Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=AI-Native+Full-Stack+%26+Systems+Engineer;High-Throughput+Backends+in+Go+%26+Python;Real-Time+WebRTC%2C+Sockets+%26+Mobile+Architecture;Algorithmic+Trading+%26+Risk+Engine+Builder;Building+Autonomous+AI-Driven+Platforms" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=60A5FA&center=true&vCenter=true&width=900&lines=AI-Native+Full-Stack+%26+Systems+Engineer;High-Throughput+Backends+in+Go+%26+Python;Real-Time+WebRTC%2C+Sockets+%26+Mobile+Architecture;Algorithmic+Trading+%26+Risk+Engine+Builder;Building+Autonomous+AI-Driven+Platforms" alt="Typing SVG" />
 </p>
 
 <!-- Social Links -->
