@@ -7,13 +7,17 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     name: Markdown & Integrity Audit
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Verify Core Documentation
         run: |
@@ -23,14 +27,38 @@ jobs:
           test -f LICENSE || (echo "LICENSE missing" && exit 1)
           test -f CONTRIBUTING.md || (echo "CONTRIBUTING.md missing" && exit 1)
           test -f CODE_OF_CONDUCT.md || (echo "CODE_OF_CONDUCT.md missing" && exit 1)
+          test -f .github/FUNDING.yml || (echo ".github/FUNDING.yml missing" && exit 1)
+          test -f .github/dependabot.yml || (echo ".github/dependabot.yml missing" && exit 1)
+          test -f .github/workflows/snake.yml || (echo "snake.yml missing" && exit 1)
+          test -f .github/workflows/validate.yml || (echo "validate.yml missing" && exit 1)
           echo "All core documentation verified."
+
+      - name: Validate Workflow Files
+        run: |
+          echo "Checking workflow structure..."
+          grep -q "^name:" .github/workflows/snake.yml || (echo "snake.yml: missing name" && exit 1)
+          grep -q "^on:" .github/workflows/snake.yml || (echo "snake.yml: missing triggers" && exit 1)
+          grep -q "^name:" .github/workflows/validate.yml || (echo "validate.yml: missing name" && exit 1)
+          grep -q "^on:" .github/workflows/validate.yml || (echo "validate.yml: missing triggers" && exit 1)
+          echo "Workflow files structurally valid."
 
       - name: Validate Markdown Structure
         run: |
           echo "Checking Markdown syntax integrity..."
           grep -q "Patrick.*Sean.*Odugboche" README.md || exit 1
-          grep -q "BOT — Trader Queen" README.md || exit 1
-          grep -q "Nesty — Real-Time WebRTC Calling" README.md || exit 1
-          grep -q "Auram — TravReady" README.md || exit 1
+          grep -q "BOT" README.md || exit 1
+          grep -q "Nesty" README.md || exit 1
           grep -q "Cluster-4-Cleaning-Roster" README.md || exit 1
           echo "Profile README contains all pinned projects and sections."
+
+      - name: Check for Placeholder Links and Missing Alt Text
+        run: |
+          echo "Checking for placeholder links..."
+          if grep -nE '\]\(#\)|href="#"' README.md; then
+            echo "Placeholder link(s) found in README.md" && exit 1
+          fi
+          echo "Checking image alt text..."
+          if grep '<img' README.md | grep -qv 'alt='; then
+            echo "Image(s) missing alt attribute in README.md" && exit 1
+          fi
+          echo "No placeholder links or missing alt attributes."

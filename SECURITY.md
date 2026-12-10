@@ -12,7 +12,6 @@ Security updates and vulnerability remediation are actively maintained for the f
 | :--- | :--- | :--- |
 | **BOT** (Trader Queen) | `main` | :white_check_mark: Active |
 | **Nesty** | `main` | :white_check_mark: Active |
-| **Auram** (TravReady) | `main` | :white_check_mark: Active |
 | **Cluster-4-Cleaning-Roster** | `main` | :white_check_mark: Active |
 | **ChainShield** | `main` | :white_check_mark: Active |
 | **Podugboch** (Profile & Meta) | `main` | :white_check_mark: Active |
@@ -50,7 +49,7 @@ Instead, report it confidentially using one of the following methods:
 
 ## 🔒 Security Best Practices & Design Standards
 
-All projects under the `Podugboch` organization adhere to the following principles:
+All projects under the `Podugboch` account adhere to the following principles:
 
 1. **Zero Secret Leakage**:
    - No API keys, database credentials, JWT secrets, or exchange tokens are ever committed to version control.

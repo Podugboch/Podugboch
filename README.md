@@ -1,11 +1,11 @@
 <!-- Animated Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0077b6&height=220&section=header&text=Patrick%20Sean%20Odugboche&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI-Native%20Full-Stack%20%26%20Systems%20Engineer&descSize=18&descAlignY=55&descColor=60a5fa" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0077b6&height=220&section=header&text=Patrick%20Sean%20Odugboche&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI-Native%20Full-Stack%20%26%20Systems%20Engineer&descSize=18&descAlignY=55&descColor=60a5fa" width="100%" alt="Patrick Sean Odugboche" />
 </div>
 
 <!-- Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=AI-Native+Full-Stack+%26+Systems+Engineer;High-Throughput+Backends+in+Go+%26+Python;Real-Time+WebRTC%2C+Sockets+%26+Mobile+Architecture;Algorithmic+Trading+%26+Risk+Engine+Builder;Building+Autonomous+AI-Driven+Platforms" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=AI-Native+Full-Stack+%26+Systems+Engineer;High-Throughput+Backends+in+Go+%26+Python;Real-Time+WebRTC%2C+Sockets+%26+Mobile+Architecture;Algorithmic+Trading+%26+Risk+Engine+Builder;Building+Autonomous+AI-Driven+Platforms" alt="Typing SVG" />
 </p>
 
 <!-- Social Links -->
@@ -14,11 +14,11 @@
   <a href="https://x.com/Jaytricks35"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter / X" /></a>
   <a href="https://www.instagram.com/jaytricks_oche"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:odu.pisc@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/sponsors/Podugboch"><img src="https://img.shields.io/badge/❤️_Sponsor-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
+  <a href="https://github.com/sponsors/Podugboch"><img src="https://img.shields.io/badge/Sponsor-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
   <a href="https://github.com/Podugboch"><img src="https://img.shields.io/github/followers/Podugboch?label=Follow&style=for-the-badge&logo=github" alt="Follow" /></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 🚀 About Me
 
@@ -31,12 +31,7 @@
 <tr><td>📍</td><td><b>Based in</b> Otukpo, Nigeria</td></tr>
 </table>
 
-<!-- GitHub Trophies -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Podugboch&theme=darkhub&no-frame=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies" width="100%" />
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 📌 Pinned Repositories
 
@@ -46,17 +41,16 @@ Detailed engineering breakdown of flagship systems:
 | :------------------ | :----------------- | :-------------------------- |
 | 1. BOT              | Algorithmic Engine | CCXT, Python, Risk Layer    |
 | 2. Nesty            | Real-Time Social   | Go, WebRTC, React 19, Redis |
-| 3. Auram            | AI Travel & Office | Gemini AI, React, Capacitor |
-| 4. Cluster-4-Roster | Facility Rotation  | TanStack Start, TypeScript  |
+| 3. Cluster-4-Roster | Facility Rotation  | TanStack Start, TypeScript  |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ### 1. 🪙 [BOT — Trader Queen: Algorithmic Multi-Exchange Trading System](https://github.com/Podugboch/BOT)
 
 [![Repository](https://img.shields.io/badge/GitHub-Podugboch%2FBOT-181717?style=flat-square&logo=github)](https://github.com/Podugboch/BOT)
 [![Language](https://img.shields.io/badge/Language-Python%203.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/Podugboch/BOT)
 [![Framework](https://img.shields.io/badge/Exchange%20Engine-CCXT%20100+-F7931A?style=flat-square)](https://github.com/ccxt/ccxt)
-[![Architecture](https://img.shields.io/badge/Risk%20Layer-Circuit%20Breaker%20%2B%20KillSwitch-red?style=flat-square)](#)
+[![Architecture](https://img.shields.io/badge/Risk%20Layer-Circuit%20Breaker%20%2B%20KillSwitch-red?style=flat-square)](https://github.com/Podugboch/BOT)
 
 > Institutional-grade algorithmic trading engine and quantitative backtester built on `ccxt`, executing across 100+ exchanges using multi-factor trend and dynamic Fibonacci filters. Features automated position sizing, hardware kill switches, daily loss circuit breakers, and an asynchronous live telemetry dashboard.
 
@@ -80,21 +74,7 @@ Detailed engineering breakdown of flagship systems:
 
 ---
 
-### 3. 🧭 [Auram — TravReady: AI Personal Office Assistant & Travel Intelligence](https://github.com/Podugboch/auram)
-
-[![Repository](https://img.shields.io/badge/GitHub-Podugboch%2Fauram-181717?style=flat-square&logo=github)](https://github.com/Podugboch/auram)
-[![Frontend](https://img.shields.io/badge/Frontend-React%2019%20%7C%20TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
-[![AI Model](https://img.shields.io/badge/AI%20Engine-Google%20Gemini%20Flash-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://ai.google.dev)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=flat-square&logo=vercel)](https://temporary-prompt-obsidian-rr1pbs6.vercel.app)
-
-> Autonomous personal office and travel intelligence assistant built on a zero-hardcoded location architecture with dynamic GPS telemetry, reverse geocoding, and real-time microclimate forecasting. Integrates Google Gemini conversational AI with offline NLP fallback, natural language task scheduling, African hospitality curation, and native Android distribution.
-
-- **Stack**: React 19, TypeScript, Vite, Tailwind CSS, Google Gemini API, Capacitor, Supabase, Leaflet
-- **Links**: [GitHub Repository](https://github.com/Podugboch/auram) • [Live App](https://temporary-prompt-obsidian-rr1pbs6.vercel.app)
-
----
-
-### 4. 🧹 [Cluster-4-Cleaning-Roster — Automated Duty Rotation & Live Countdown Engine](https://github.com/Podugboch/Cluster-4-Cleaning-Roster)
+### 3. 🧹 [Cluster-4-Cleaning-Roster — Automated Duty Rotation & Live Countdown Engine](https://github.com/Podugboch/Cluster-4-Cleaning-Roster)
 
 [![Repository](https://img.shields.io/badge/GitHub-Podugboch%2FCluster--4--Cleaning--Roster-181717?style=flat-square&logo=github)](https://github.com/Podugboch/Cluster-4-Cleaning-Roster)
 [![Framework](https://img.shields.io/badge/Framework-TanStack%20Start%20%7C%20React%2019-FF4154?style=flat-square&logo=react)](https://tanstack.com/start)
@@ -106,7 +86,7 @@ Detailed engineering breakdown of flagship systems:
 - **Stack**: React 19, TanStack Start, TanStack Router, TypeScript 5.8, Tailwind CSS 4, Cloudflare Workers
 - **Links**: [GitHub Repository](https://github.com/Podugboch/Cluster-4-Cleaning-Roster)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 🌟 Other Noteworthy Projects
 
@@ -114,11 +94,11 @@ Detailed engineering breakdown of flagship systems:
 | :--- | :--- | :--- | :--- |
 | 🛡️ **ChainShield** | AI Anti-Phishing Scanner & Crypto Scam Forensics Platform | JavaScript, AI Heuristics, Web Security | [Repo](https://github.com/Podugboch/chainshield) |
 | 📈 **Chief-Trader** | Algorithmic Market Scanner, Trend Analyzer & Execution Monitor | Python, Pandas, Financial APIs | [Repo](https://github.com/Podugboch/Chief-Trader) |
-| 🎓 **STAC-Alumni-Connect** | Networking and community platform connecting alumni for mentorship and career opportunities | Full-Stack Web, PostgreSQL, REST APIs | [Repo](https://github.com/Podugboch/STAC-Alumni-Connect-) |
+| 💸 **PaySplit** | Automated salary-routing API that splits incoming income into savings and beneficiary payouts by custom rules, with full ledger tracking | Go, REST APIs | [Repo](https://github.com/Podugboch/PaySplit) |
 | ⚙️ **DocDecoder** | High-efficiency document forensic decoder and automated structural metadata parser | Go, Python, Shell | [Repo](https://github.com/Podugboch/docdecoder) |
 | 🧪 **MyProject** | Exploratory low-level systems programming, memory management & network primitives | Go, C, Systems Tooling | [Repo](https://github.com/Podugboch/myproject) |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 🛠️ Complete Technical Skill Matrix
 
@@ -139,23 +119,13 @@ Detailed engineering breakdown of flagship systems:
 └─────────────────────────┴────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Podugboch&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=60a5fa&icon_color=60a5fa&text_color=c9d1d9" alt="Patrick's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Podugboch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9" alt="Top Languages" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=Podugboch&theme=tokyonight&hide_border=true&background=0d1117&stroke=30363d&ring=60a5fa&fire=f97316&currStreakLabel=60a5fa" alt="GitHub Streak" width="97%" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Podugboch&theme=tokyonight&hide_border=true&background=0d1117&stroke=30363d&ring=60a5fa&fire=f97316&currStreakLabel=60a5fa" alt="GitHub Streak" width="97%" />
-</p>
-
-<!-- Contribution Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Podugboch&bg_color=0d1117&color=60a5fa&line=60a5fa&point=f97316&area=true&area_color=1a1b27&hide_border=true" width="100%" />
-</div>
 
 <br/>
 
@@ -166,7 +136,7 @@ Detailed engineering breakdown of flagship systems:
   <img alt="github-snake" src="https://raw.githubusercontent.com/Podugboch/Podugboch/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 💖 Support My Work
 
@@ -174,11 +144,11 @@ If my projects, tools, or open-source contributions have helped you — consider
 
 <p align="center">
   <a href="https://github.com/sponsors/Podugboch">
-    <img src="https://img.shields.io/badge/❤️_Sponsor_Me_on_GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" />
+    <img src="https://img.shields.io/badge/Sponsor_Me_on_GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor me on GitHub" />
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 🛡️ Fortification & Engineering Standards
 
@@ -194,7 +164,7 @@ If my projects, tools, or open-source contributions have helped you — consider
 - 🧪 **Continuous Validation**: Automated GitHub Actions auditing markdown integrity, links, and documents on push.
 - 🤝 **Open Governance**: Standardized policies under [`SECURITY.md`](SECURITY.md), [`CONTRIBUTING.md`](CONTRIBUTING.md), and [`LICENSE`](LICENSE).
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 🤝 Let's Connect & Build
 
@@ -210,7 +180,7 @@ Whether you are looking to collaborate on distributed systems, real-time protoco
 
 <!-- Profile View Counter -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Podugboch&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS&labelColor=1a1b27" />
+  <img src="https://komarev.com/ghpvc/?username=Podugboch&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS&labelColor=1a1b27" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -218,4 +188,4 @@ Whether you are looking to collaborate on distributed systems, real-time protoco
 </p>
 
 <!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0077b6&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0077b6&height=120&section=footer" width="100%" alt="" />
